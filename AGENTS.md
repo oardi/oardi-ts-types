@@ -42,3 +42,9 @@
   must point to the commit containing the matching version and changelog.
 - Create commits or tags, push, or publish only on explicit user instruction.
   Never create a tag merely because the documentation mentions it.
+
+## Implementation
+
+Keep implementations simple, readable and focused while fully satisfying the requirements. Prefer existing project patterns, components, utilities and types when they fit the problem. Do not sacrifice correctness, robustness, accessibility or necessary validation for brevity or reuse.
+
+Do not add comments or JSDoc that merely restate self-explanatory code, names or behavior, including generic component summaries. Keep comments for non-obvious reasons, constraints, pitfalls and consumer usage notes that add information beyond the code itself.
