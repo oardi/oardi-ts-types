@@ -6,7 +6,9 @@
   release tag or commit hash. Do not configure a registry or publish to npm.
 - Keep the repository small: `index.d.ts`, `tests/types.test.ts`, `package.json`,
   `package-lock.json`, `tsconfig.test.json`, `readme.md`, `changelog.md`, `LICENSE`,
-  `AGENTS.md`, `.gitignore`, and `.github/workflows/ci.yml`.
+  `AGENTS.md`, `.gitignore`, `.github/workflows/ci.yml`, `.editorconfig`,
+  `.prettierrc.json`, `.prettierignore`, `.vscode/extensions.json`, and
+  `.vscode/settings.json`.
 - Define and export `Nullable<T> = T | null`, `Optional<T> = T | undefined`, and
   `Dictionary<T> = Record<string, T>` directly in `index.d.ts`.
 - Keep `index.d.ts` checked in and use it as the public entry point through
@@ -33,6 +35,15 @@
 - Run `npm ci` when setting up the checkout and `npm run validate` after changes.
   Validation must combine compiler tests and Prettier's format check. CI must
   run the same installation and validation commands.
+
+## TODO archive
+
+- Whenever a task completes an entry in `todo.md`, move the completed entry to
+  `done.md` in the same change instead of deleting it or leaving it in the active
+  backlog.
+- Preserve the entry's relevant details and add its completion status. Create `done.md` if it does not exist.
+- For partially completed entries, archive only the completed work and keep all
+  remaining requirements in `todo.md`.
 
 ## Versions and Git
 

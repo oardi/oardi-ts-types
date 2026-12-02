@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+## Released
+
 ## 0.1.1 - 2026-11-18
 
 - Add shared EditorConfig, Prettier, and VS Code settings.

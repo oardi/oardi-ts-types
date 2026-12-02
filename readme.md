@@ -9,11 +9,8 @@ It is installed directly from GitHub and is not published to an npm registry.
 Pin the dependency to a release tag:
 
 ```sh
-npm install --save-dev @oardi/ts-types@github:oardi/oardi-ts-types#v0.1.0
+npm install --save-dev @oardi/ts-types@github:oardi/oardi-ts-types#v0.1.1
 ```
-
-The tag command is an example for the `0.1.0` release; the tag must exist before
-installation. Tags are created only on explicit request.
 
 Alternatively, pin to a full commit hash (replace `<full-commit-hash>` with an
 existing 40-character commit SHA):
